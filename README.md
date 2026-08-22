@@ -24,7 +24,8 @@ Techincal Assesment for Data Engineer
 	Ans:I would add the GenAI step after the weekly sales data is prepared and validated in the gold layer. I pass the validated sales metrics to the LLM to generate a simple business summary and make sure LLM only uses the validated gold data and does not generate or calculate its own numbers 
 
 
-##################################################################################################
+##############################################################################################
+
 
 **Deliverables**
 
@@ -62,6 +63,7 @@ I used an AI assistant to help with code suggestions and troubleshooting during 
 
 #################################################################################################
 
+
 **End-to-End Databricks Job Pipeline**
 
 Created and successfully executed an end-to-end Databricks Job to process the data from raw CSV files through the Gold layer.
@@ -72,3 +74,16 @@ Please find the below screenshot for reference.
 
 <img width="1885" height="852" alt="image" src="https://github.com/user-attachments/assets/4a198d1d-c62e-4495-81b9-b20dcd442fc6" />
 
+
+################################################################################################
+
+
+**Unity Catalog Implementation**
+
+I implemented Unity Catalog to organize and manage the data using a centralized catalog and separate schemas for the Bronze, Silver, and Gold layers.
+
+The kfed catalog contains the required schemas and Gold-layer tables, providing a clear structure for data management and access control.
+
+Please find the below screenshot for reference.
+
+<img width="1887" height="858" alt="image" src="https://github.com/user-attachments/assets/fd3d025d-1dc0-4704-823f-b49ecf9b9682" />
