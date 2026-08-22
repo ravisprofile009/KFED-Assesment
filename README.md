@@ -4,10 +4,10 @@ Techincal Assesment for Data Engineer
 **Part D — Technical Questions **
 
 1.Your pipeline currently runs as a full reload. Describe how you would change it to process only new/changed records incrementally in Databricks (name the specific feature(s) you would use)?
-Will change the full load to an incremental load to process only new and changed data. Will use Auto Loader to identify new files, checkpointing to track processed files, and Delta Merge to insert new records and update existing records.  
+  Ans: Will change the full load to an incremental load to process only new and changed data. Will use Auto Loader to identify new files, checkpointing to track processed files, and Delta Merge to insert new records and update existing records.
 
 2. Which 2–3 Spark/Delta Lake optimization techniques would you apply to this pipeline as data volume grows into the hundreds of millions of rows, and why? 
-I will optimize joins by using broadcast joins for small tables, filter data, and select only required columns as early as possible, and use Delta Optimize to manage small files.  
+  Ans: I will optimize joins by using broadcast joins for small tables, filter data, and select only required columns as early as possible, and use Delta Optimize to manage small files.  
 
 3.How would you use Unity Catalog to govern access to the customer email column specifically, while still allowing analysts to query the rest of the customers table? 
 I will use Unity Catalog to control access to the customers email column. Analysts can access the other columns in the customer table, while the email column can be restricted or masked. so analysts can work with customer data without exposing sensitive email information 
