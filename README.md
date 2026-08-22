@@ -2,7 +2,8 @@
 Techincal Assesment for Data Engineer
 
 **Part D — Technical Questions **
-1.Your pipeline currently runs as a full reload. Describe how you would change it to process only new/changed records incrementally in Databricks (name the specific feature(s) you would use)? 
+
+1.Your pipeline currently runs as a full reload. Describe how you would change it to process only new/changed records incrementally in Databricks (name the specific feature(s) you would use)?
 Will change the full load to an incremental load to process only new and changed data. Will use Auto Loader to identify new files, checkpointing to track processed files, and Delta Merge to insert new records and update existing records.  
 
 2. Which 2–3 Spark/Delta Lake optimization techniques would you apply to this pipeline as data volume grows into the hundreds of millions of rows, and why? 
